@@ -59,3 +59,5 @@ public class CajeroAutomatico {
         scanner.close();
     }
 }
+<img width="789" height="1160" alt="DF cajero Erazo drawio" src="https://github.com/user-attachments/assets/9cf5b141-8399-46d7-b57f-50e9659ff338" />
+
