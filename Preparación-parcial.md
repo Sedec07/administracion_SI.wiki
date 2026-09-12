@@ -32,5 +32,6 @@ public class Main
 
 
 caja registradora
+[Blank diagram.pdf](https://github.com/user-attachments/files/32135749/Blank.diagram.pdf)
 
 
